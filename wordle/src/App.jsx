@@ -7,9 +7,8 @@ import "./App.css";
 const words = ["APPLE", "GRAPE", "PLANT", "BREAD", "SMILE"];
 
 function App() {
-  const [solution, setSolution] = useState(
-    () => words[Math.floor(Math.random() * words.length)]
-  );
+  const [solution, setSolution] = useState("MOUSE");
+  
 
   const [currentGuess, setCurrentGuess] = useState("");
   const [guesses, setGuesses] = useState([]);
